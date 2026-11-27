@@ -23,10 +23,11 @@
 module vga_controller
 (
     input logic clk_div,
+    input logic [3:0] photo_id,
     input logic [11:0] pixel,
     output logic HSync, VSync,
     output logic [3:0] R, G, B,
-    output logic [14:0] addr
+    output logic [18:0] addr
     );
     logic [9:0] H_count = 0;
     logic [9:0] V_count = 0;
@@ -58,14 +59,18 @@ module vga_controller
     
     //Parameterization --> Can I parameterize this somehow, without having a million parameters?
     
+    logic HSync_dly = 1'b1;
+    logic VSync_dly = 1'b1;
     
     //H_count and V_count
     
        always_ff @(posedge clk_div) begin
+       
+       
         //H_count
-        if(H_count > 799) begin
+        if(H_count == 799) begin
             H_count <= '0;
-            if (V_count > 524) begin
+            if (V_count == 524) begin
                 V_count <= '0;
              end
            else begin
@@ -75,8 +80,11 @@ module vga_controller
         else begin 
             H_count <= H_count + 1;
         end
-        HSync <= (H_count >= 656 && H_count < 752);
-        VSync <= (V_count >= 490 && V_count > 492);
+        HSync_dly <= ~(H_count >= 656 && H_count < 752);
+        VSync_dly <= ~(V_count >= 490 && V_count < 492);
+        
+        HSync <= HSync_dly;
+        VSync <= VSync_dly;
     end
 
     
@@ -85,14 +93,21 @@ module vga_controller
             R <= pixel[11:8];
             G <= pixel[7:4];
             B <= pixel[3:0];
+        end else begin
+            R <= '0;
+            G <= '0;
+            B <= '0;
         end
     end
     
     
-    logic [7:0] image_x = H_count [9:2]; //H_count / 4
-    logic [6:0] image_y = V_count[8:2]; //V_count / 4
+    logic [7:0] image_x;
+    logic [6:0] image_y;
     
-    assign addr = image_y * 160 + image_x;
+    assign image_x = (H_count * 12'd3) >> 3;
+    assign image_y = (V_count * 12'd3) >> 3;
+    
+    assign addr = (H_count < 640 && V_count < 480) ?  photo_id * 19'd43200 + image_y * 19'd240 + image_x : 19'd0;
     
     
     

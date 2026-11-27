@@ -22,6 +22,7 @@
 
 module vga_top(
         input logic clk, rst, button,
+        input logic [3:0] sw, //for photo_id selection
         output logic HSync, VSync,
         output logic [3:0] R, G, B
     );
@@ -36,15 +37,18 @@ module vga_top(
         .clk_div(clk_div)
     );
     
-    logic [14:0] addr;
+    logic [18:0] addr;
     logic [11:0] pixel;
+    
+    logic [3:0] photo_id = (sw < 10) ? sw: 4'd0;
     
    
    vga_controller vga_1 
    (
     .clk_div(clk_div),
      .pixel(pixel),
-    .HSync(Hsync),
+     .photo_id(photo_id),
+    .HSync(HSync),
     .VSync(VSync),
     .R(R),
     .G(G),
@@ -56,6 +60,7 @@ module vga_top(
     image_rom rom_1 (
     .clk_div(clk_div),
     .addr(addr),
+    .photo_id(photo_id),
     .pixel(pixel)
     );
     

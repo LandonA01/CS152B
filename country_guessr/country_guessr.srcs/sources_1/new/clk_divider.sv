@@ -28,17 +28,12 @@ module clk_divider(
     logic [1:0] clk_cnt;
     
     always_ff @(posedge clk) begin
-        if (rst) clk_cnt <= '0;
-        else begin
-            if (clk_cnt == 1)
-                clk_cnt <= '0;
-            else begin 
-                clk_cnt <= clk_cnt + 1;
-                clk_div <= ~clk_div;
-                end
-        end
+        if (rst) clk_cnt <= 2'd0;
+        else clk_cnt <= clk_cnt + 2'd1;
     end
     
+    
+    assign clk_div = clk_cnt[1];
  
     
  

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Nov 27 15:07:12 2026
+# Process ID         : 48631
+# Current directory  : /home/landon/country_guessr/country_guessr.runs/synth_1
+# Command line       : vivado -log vga_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source vga_top.tcl
+# Log file           : /home/landon/country_guessr/country_guessr.runs/synth_1/vga_top.vds
+# Journal file       : /home/landon/country_guessr/country_guessr.runs/synth_1/vivado.jou
+# Running On         : landon-HP-Pavilion-Laptop-15-cs3xxx
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz
+# CPU Frequency      : 977.675 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16533 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20828 MB
+# Available Virtual  : 13456 MB
+#-----------------------------------------------------------
+source vga_top.tcl -notrace
