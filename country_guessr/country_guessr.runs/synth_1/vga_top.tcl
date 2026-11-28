@@ -74,10 +74,29 @@ set_property ip_output_repo /home/landon/country_guessr/country_guessr.cache/ip 
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_mem /home/landon/photo.mem
+read_verilog {
+  /home/landon/country_guessr/country_guessr.srcs/sources_1/new/text_strings.svh
+  /home/landon/country_guessr/country_guessr.srcs/sources_1/new/font_functions.svh
+}
+set_property file_type "Verilog Header" [get_files /home/landon/country_guessr/country_guessr.srcs/sources_1/new/text_strings.svh]
+set_property file_type "Verilog Header" [get_files /home/landon/country_guessr/country_guessr.srcs/sources_1/new/font_functions.svh]
+read_mem {
+  /home/landon/Downloads/CountryGuessr_197_Countries_4000km_Scoring/CountryGuessr_197_Countries/assets/distances.mem
+  /home/landon/Downloads/CountryGuessr_197_Countries_4000km_Scoring/CountryGuessr_197_Countries/assets/country_names.mem
+  /home/landon/Downloads/CountryGuessr_197_Countries_4000km_Scoring/CountryGuessr_197_Countries/assets/world_map.mem
+  /home/landon/Desktop/photos.mem
+  /home/landon/Desktop/palettes.mem
+}
 read_verilog -library xil_defaultlib -sv {
   /home/landon/country_guessr/country_guessr.srcs/sources_1/new/clk_divider.sv
+  /home/landon/Downloads/country_data_pkg.sv
+  /home/landon/country_guessr/country_guessr.srcs/sources_1/new/country_data_pkg.sv
+  /home/landon/country_guessr/country_guessr.srcs/sources_1/new/game_controller.sv
   /home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv
+  /home/landon/country_guessr/country_guessr.srcs/sources_1/new/input_buttons.sv
+  /home/landon/country_guessr/country_guessr.srcs/sources_1/new/map_cursor.sv
+  /home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv
+  /home/landon/country_guessr/country_guessr.srcs/sources_1/new/score_lookup.sv
   /home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_controller.sv
   /home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_top.sv
 }
@@ -90,8 +109,8 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc /home/landon/Downloads/Nexys-A7-100T-Master.xdc
-set_property used_in_implementation false [get_files /home/landon/Downloads/Nexys-A7-100T-Master.xdc]
+read_xdc /home/landon/Downloads/CountryGuessr_197_Countries_4000km_Scoring/CountryGuessr_197_Countries/assets/nexys_a7_countryguessr.xdc
+set_property used_in_implementation false [get_files /home/landon/Downloads/CountryGuessr_197_Countries_4000km_Scoring/CountryGuessr_197_Countries/assets/nexys_a7_countryguessr.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
 

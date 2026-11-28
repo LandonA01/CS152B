@@ -7,7 +7,7 @@
   **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Fri Nov 27 15:07:12 2026
+  **** Start of session at: Fri Nov 27 21:19:55 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -24,124 +24,182 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 48683
+INFO: [Synth 8-7075] Helper process launched with PID 211726
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2132.754 ; gain = 443.711 ; free physical = 1587 ; free virtual = 11580
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2135.293 ; gain = 443.711 ; free physical = 2584 ; free virtual = 11073
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'vga_top' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_top.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'clk_divider' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/clk_divider.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'clk_divider' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/clk_divider.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'vga_controller' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_controller.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'vga_controller' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_controller.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'image_rom' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:23]
-INFO: [Synth 8-3876] $readmem data file 'photo.mem' is read successfully [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:37]
-CRITICAL WARNING: [Synth 8-4445] could not open $readmem data file 'palettes.mem'; please make sure the file is added to project and has read permission, ignoring [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:38]
-INFO: [Synth 8-6155] done synthesizing module 'image_rom' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'vga_top' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_top.sv:23]
-WARNING: [Synth 8-6014] Unused sequential element pixel_index_reg was removed.  [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:45]
-WARNING: [Synth 8-6014] Unused sequential element photo_id_dly_reg was removed.  [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:46]
-WARNING: [Synth 8-3848] Net palette in module/entity image_rom does not have driver. [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:34]
-WARNING: [Synth 8-7129] Port pixel[11] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[10] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[9] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[8] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[7] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[6] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[5] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[4] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[3] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[2] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[1] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port pixel[0] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port clk_div in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[18] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[17] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[16] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[15] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[14] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[13] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[12] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[11] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[10] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[9] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[8] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[7] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[6] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[5] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[4] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[3] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[2] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[1] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port addr[0] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port photo_id[3] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port photo_id[2] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port photo_id[1] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port photo_id[0] in module image_rom is either unconnected or has no load
-WARNING: [Synth 8-7129] Port button in module vga_top is either unconnected or has no load
+CRITICAL WARNING: [Synth 8-9873] overwriting previous definition of package 'country_data_pkg' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/country_data_pkg.sv:687]
+INFO: [Synth 8-9937] previous definition of design element 'country_data_pkg' is here [/home/landon/Downloads/country_data_pkg.sv:687]
+INFO: [Synth 8-6157] synthesizing module 'vga_top' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_top.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'clk_divider' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/clk_divider.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'clk_divider' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/clk_divider.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'input_buttons' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/input_buttons.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'input_buttons' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/input_buttons.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'map_cursor' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/map_cursor.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'map_cursor' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/map_cursor.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'score_lookup' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/score_lookup.sv:9]
+INFO: [Synth 8-3876] $readmem data file 'distances.mem' is read successfully [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/score_lookup.sv:20]
+INFO: [Synth 8-6155] done synthesizing module 'score_lookup' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/score_lookup.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'game_controller' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/game_controller.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'game_controller' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/game_controller.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'image_rom' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:3]
+INFO: [Synth 8-3876] $readmem data file 'photos.mem' is read successfully [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:15]
+INFO: [Synth 8-3876] $readmem data file 'palettes.mem' is read successfully [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:16]
+INFO: [Synth 8-6155] done synthesizing module 'image_rom' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/image_rom.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'vga_controller' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_controller.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'scene_renderer' [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:4]
+WARNING: [Synth 8-2898] ignoring malformed $readmem task: invalid memory name [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:28]
+INFO: [Synth 8-3876] $readmem data file 'country_names.mem' is read successfully [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:29]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:421]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:421]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:421]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:421]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:421]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:68]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:468]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:490]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:453]
+INFO: [Synth 8-6155] done synthesizing module 'scene_renderer' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'vga_controller' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_controller.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'vga_top' (0#1) [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/vga_top.sv:3]
+WARNING: [Synth 8-3936] Found unconnected internal register 'five_times_distance_reg' and it is trimmed from '19' to '15' bits. [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/score_lookup.sv:34]
+WARNING: [Synth 8-3848] Net world_land in module/entity scene_renderer does not have driver. [/home/landon/country_guessr/country_guessr.srcs/sources_1/new/scene_renderer.sv:25]
+WARNING: [Synth 8-7129] Port clk_div in module scene_renderer is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2215.285 ; gain = 526.242 ; free physical = 1484 ; free virtual = 11477
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2510.535 ; gain = 818.953 ; free physical = 2196 ; free virtual = 10694
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2232.191 ; gain = 543.148 ; free physical = 1484 ; free virtual = 11477
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2510.535 ; gain = 818.953 ; free physical = 2196 ; free virtual = 10694
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2232.191 ; gain = 543.148 ; free physical = 1484 ; free virtual = 11477
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2510.535 ; gain = 818.953 ; free physical = 2196 ; free virtual = 10694
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2232.191 ; gain = 0.000 ; free physical = 1484 ; free virtual = 11477
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2510.535 ; gain = 0.000 ; free physical = 2205 ; free virtual = 10703
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [/home/landon/Downloads/Nexys-A7-100T-Master.xdc]
-Finished Parsing XDC File [/home/landon/Downloads/Nexys-A7-100T-Master.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/landon/Downloads/Nexys-A7-100T-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/vga_top_propImpl.xdc].
+Parsing XDC File [/home/landon/Downloads/CountryGuessr_197_Countries_4000km_Scoring/CountryGuessr_197_Countries/assets/nexys_a7_countryguessr.xdc]
+Finished Parsing XDC File [/home/landon/Downloads/CountryGuessr_197_Countries_4000km_Scoring/CountryGuessr_197_Countries/assets/nexys_a7_countryguessr.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/landon/Downloads/CountryGuessr_197_Countries_4000km_Scoring/CountryGuessr_197_Countries/assets/nexys_a7_countryguessr.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/vga_top_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/vga_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2350.656 ; gain = 0.000 ; free physical = 1479 ; free virtual = 11472
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2590.367 ; gain = 0.000 ; free physical = 2212 ; free virtual = 10710
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2350.691 ; gain = 0.000 ; free physical = 1479 ; free virtual = 11472
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2590.402 ; gain = 0.000 ; free physical = 2212 ; free virtual = 10710
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2350.691 ; gain = 661.648 ; free physical = 1496 ; free virtual = 11489
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2590.402 ; gain = 898.820 ; free physical = 2253 ; free virtual = 10751
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a100tcsg324-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2358.660 ; gain = 669.617 ; free physical = 1496 ; free virtual = 11490
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2598.371 ; gain = 906.789 ; free physical = 2252 ; free virtual = 10750
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2358.660 ; gain = 669.617 ; free physical = 1496 ; free virtual = 11490
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2598.371 ; gain = 906.789 ; free physical = 2252 ; free virtual = 10750
 ---------------------------------------------------------------------------------
+WARNING: [Synth 8-6040] Register alphabetical_index_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+WARNING: [Synth 8-6040] Register alphabetical_index_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'game_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   START |                            00001 |                              000
+                   PHOTO |                            00010 |                              001
+                   GUESS |                            00100 |                              010
+                  RESULT |                            01000 |                              011
+                FINISHED |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'game_controller'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2358.660 ; gain = 669.617 ; free physical = 1496 ; free virtual = 11490
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2693.699 ; gain = 1002.117 ; free physical = 2144 ; free virtual = 10651
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
-	   2 Input   10 Bit       Adders := 2     
+	   3 Input   33 Bit       Adders := 5     
+	   2 Input   32 Bit       Adders := 39    
+	   3 Input   32 Bit       Adders := 2     
+	   2 Input   22 Bit       Adders := 2     
+	   2 Input   15 Bit       Adders := 2     
+	   2 Input   13 Bit       Adders := 1     
+	   2 Input   12 Bit       Adders := 5     
+	   2 Input   10 Bit       Adders := 7     
+	   3 Input   10 Bit       Adders := 10    
+	   2 Input    9 Bit       Adders := 1     
+	   4 Input    8 Bit       Adders := 1     
+	   3 Input    8 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 4     
+	   2 Input    7 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 122   
+	   2 Input    3 Bit       Adders := 4     
 	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   4 Input      1 Bit         XORs := 1     
 +---Registers : 
-	               10 Bit    Registers := 4     
-	                4 Bit    Registers := 3     
+	               22 Bit    Registers := 2     
+	               16 Bit    Registers := 2     
+	               15 Bit    Registers := 1     
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 1     
+	               10 Bit    Registers := 7     
+	                8 Bit    Registers := 4     
+	                5 Bit    Registers := 3     
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 1     
 	                2 Bit    Registers := 1     
-	                1 Bit    Registers := 4     
+	                1 Bit    Registers := 7     
++---ROMs : 
+	                    ROMs := 1     
 +---Muxes : 
-	   2 Input   19 Bit        Muxes := 1     
-	   2 Input    4 Bit        Muxes := 3     
+	   2 Input   32 Bit        Muxes := 38    
+	   2 Input   22 Bit        Muxes := 4     
+	   2 Input   21 Bit        Muxes := 1     
+	   2 Input   19 Bit        Muxes := 3     
+	   5 Input   16 Bit        Muxes := 1     
+	   5 Input   15 Bit        Muxes := 1     
+	   2 Input   13 Bit        Muxes := 1     
+	   5 Input   13 Bit        Muxes := 1     
+	   3 Input   12 Bit        Muxes := 2     
+	   2 Input   12 Bit        Muxes := 8     
+	   2 Input   11 Bit        Muxes := 6     
+	   6 Input   11 Bit        Muxes := 5     
+	   2 Input   10 Bit        Muxes := 10    
+	   5 Input   10 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 10    
+	   2 Input    7 Bit        Muxes := 31    
+	  11 Input    7 Bit        Muxes := 2     
+	   4 Input    7 Bit        Muxes := 1     
+	   8 Input    7 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 7     
+	   5 Input    5 Bit        Muxes := 2     
+	   8 Input    5 Bit        Muxes := 36    
+	   7 Input    5 Bit        Muxes := 1     
+	   6 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 104   
+	   8 Input    4 Bit        Muxes := 1     
+	   3 Input    4 Bit        Muxes := 1     
+	   5 Input    4 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 3     
+	   7 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 41    
+	   5 Input    1 Bit        Muxes := 5     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -158,31 +216,75 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
-WARNING: [Synth 8-7129] Port button in module vga_top is either unconnected or has no load
-WARNING: [Synth 8-7129] Port sw[3] in module vga_top is either unconnected or has no load
-WARNING: [Synth 8-7129] Port sw[2] in module vga_top is either unconnected or has no load
-WARNING: [Synth 8-7129] Port sw[1] in module vga_top is either unconnected or has no load
-WARNING: [Synth 8-7129] Port sw[0] in module vga_top is either unconnected or has no load
+WARNING: [Synth 8-6040] Register alphabetical_index_reg_rep driving address of a ROM cannot be packed in BRAM/URAM because of presence of initial value.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2358.660 ; gain = 669.617 ; free physical = 1478 ; free virtual = 11478
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:41 ; elapsed = 00:01:42 . Memory (MB): peak = 2986.980 ; gain = 1295.398 ; free physical = 1832 ; free virtual = 10399
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++---------------+-------------------+---------------+----------------+
+|Module Name    | RTL Object        | Depth x Width | Implemented As | 
++---------------+-------------------+---------------+----------------+
+|map_cursor     | alphabet_count    | 32x5          | LUT            | 
+|map_cursor     | alphabet_start    | 32x8          | LUT            | 
+|map_cursor     | alphabet_country  | 256x8         | LUT            | 
+|map_cursor     | cursor_x0         | 256x9         | LUT            | 
+|map_cursor     | cursor_y0         | 256x9         | LUT            | 
+|image_rom      | memory            | 524288x8      | LUT            | 
+|image_rom      | palette           | 4096x12       | LUT            | 
+|scene_renderer | country_y0        | 256x9         | LUT            | 
+|scene_renderer | country_x0        | 256x9         | LUT            | 
+|scene_renderer | alphabet_count0   | 32x5          | LUT            | 
+|scene_renderer | alphabet_start0   | 32x8          | LUT            | 
+|scene_renderer | alphabet_country0 | 256x8         | LUT            | 
+|scene_renderer | names             | 8192x8        | LUT            | 
+|vga_top        | p_0_out           | 4096x12       | LUT            | 
+|vga_top        | p_0_out           | 8192x8        | LUT            | 
+|vga_top        | ui_char0          | 32x7          | LUT            | 
+|vga_top        | alphabet_start0   | 32x8          | LUT            | 
+|vga_top        | alphabet_count0   | 32x5          | LUT            | 
+|vga_top        | country_x0        | 256x9         | LUT            | 
+|vga_top        | country_y0        | 256x9         | LUT            | 
+|vga_top        | static_char       | 32x7          | LUT            | 
+|vga_top        | static_char       | 32x7          | LUT            | 
+|vga_top        | static_char       | 32x7          | LUT            | 
+|vga_top        | static_char       | 32x7          | LUT            | 
+|vga_top        | static_char       | 32x7          | LUT            | 
+|vga_top        | static_char       | 32x7          | LUT            | 
+|vga_top        | static_char       | 32x7          | LUT            | 
+|vga_top        | ui_char0          | 32x7          | LUT            | 
+|vga_top        | alphabet_country0 | 256x8         | LUT            | 
+|map_cursor     | alphabet_count    | 32x5          | LUT            | 
+|map_cursor     | alphabet_start    | 32x8          | LUT            | 
+|map_cursor     | alphabet_country  | 256x8         | LUT            | 
+|map_cursor     | cursor_x0         | 256x9         | LUT            | 
+|map_cursor     | cursor_y0         | 256x9         | LUT            | 
++---------------+-------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2390.660 ; gain = 701.617 ; free physical = 1418 ; free virtual = 11416
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:47 ; elapsed = 00:01:48 . Memory (MB): peak = 2986.980 ; gain = 1295.398 ; free physical = 1831 ; free virtual = 10398
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2390.660 ; gain = 701.617 ; free physical = 1418 ; free virtual = 11416
+Finished Timing Optimization : Time (s): cpu = 00:01:55 ; elapsed = 00:01:56 . Memory (MB): peak = 2986.980 ; gain = 1295.398 ; free physical = 1828 ; free virtual = 10396
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance score/distance_km_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2409.691 ; gain = 720.648 ; free physical = 1402 ; free virtual = 11401
+Finished Technology Mapping : Time (s): cpu = 00:02:05 ; elapsed = 00:02:06 . Memory (MB): peak = 3079.551 ; gain = 1387.969 ; free physical = 1734 ; free virtual = 10301
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -200,37 +302,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2575.504 ; gain = 886.461 ; free physical = 1264 ; free virtual = 11270
+Finished IO Insertion : Time (s): cpu = 00:02:11 ; elapsed = 00:02:12 . Memory (MB): peak = 3079.551 ; gain = 1387.969 ; free physical = 1733 ; free virtual = 10300
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2575.504 ; gain = 886.461 ; free physical = 1264 ; free virtual = 11270
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:11 ; elapsed = 00:02:13 . Memory (MB): peak = 3079.551 ; gain = 1387.969 ; free physical = 1733 ; free virtual = 10300
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2575.504 ; gain = 886.461 ; free physical = 1264 ; free virtual = 11270
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:21 ; elapsed = 00:02:23 . Memory (MB): peak = 3079.551 ; gain = 1387.969 ; free physical = 1653 ; free virtual = 10220
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2575.504 ; gain = 886.461 ; free physical = 1264 ; free virtual = 11270
+Finished Renaming Generated Ports : Time (s): cpu = 00:06:04 ; elapsed = 00:06:06 . Memory (MB): peak = 3079.551 ; gain = 1387.969 ; free physical = 1753 ; free virtual = 10306
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2575.504 ; gain = 886.461 ; free physical = 1264 ; free virtual = 11270
+Finished Handling Custom Attributes : Time (s): cpu = 00:06:06 ; elapsed = 00:06:08 . Memory (MB): peak = 3079.551 ; gain = 1387.969 ; free physical = 1753 ; free virtual = 10306
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2575.504 ; gain = 886.461 ; free physical = 1264 ; free virtual = 11270
+Finished Renaming Generated Nets : Time (s): cpu = 00:06:08 ; elapsed = 00:06:09 . Memory (MB): peak = 3079.551 ; gain = 1387.969 ; free physical = 1753 ; free virtual = 10306
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -243,43 +345,50 @@ Report BlackBoxes:
 +-+--------------+----------+
 
 Report Cell Usage: 
-+------+-----+------+
-|      |Cell |Count |
-+------+-----+------+
-|1     |BUFG |     1|
-|2     |LUT1 |     1|
-|3     |LUT2 |     4|
-|4     |LUT3 |     3|
-|5     |LUT4 |     5|
-|6     |LUT5 |    10|
-|7     |LUT6 |     9|
-|8     |FDRE |    26|
-|9     |IBUF |     2|
-|10    |OBUF |    14|
-+------+-----+------+
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     2|
+|2     |CARRY4   |  1081|
+|3     |LUT1     |   348|
+|4     |LUT2     |  1866|
+|5     |LUT3     |  1556|
+|6     |LUT4     |  1918|
+|7     |LUT5     |  3896|
+|8     |LUT6     | 55424|
+|9     |MUXF7    | 23510|
+|10    |MUXF8    |  8176|
+|11    |RAMB36E1 |     1|
+|12    |FDRE     |   245|
+|13    |FDSE     |     7|
+|14    |IBUF     |     7|
+|15    |OBUF     |    14|
++------+---------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2575.504 ; gain = 886.461 ; free physical = 1264 ; free virtual = 11270
+Finished Writing Synthesis Report : Time (s): cpu = 00:06:08 ; elapsed = 00:06:10 . Memory (MB): peak = 3079.551 ; gain = 1387.969 ; free physical = 1753 ; free virtual = 10306
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2575.504 ; gain = 767.961 ; free physical = 1264 ; free virtual = 11270
-Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2575.512 ; gain = 886.461 ; free physical = 1264 ; free virtual = 11270
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:06:06 ; elapsed = 00:06:08 . Memory (MB): peak = 3079.551 ; gain = 1308.102 ; free physical = 1753 ; free virtual = 10306
+Synthesis Optimization Complete : Time (s): cpu = 00:06:08 ; elapsed = 00:06:10 . Memory (MB): peak = 3079.559 ; gain = 1387.969 ; free physical = 1753 ; free virtual = 10306
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2575.512 ; gain = 0.000 ; free physical = 1264 ; free virtual = 11270
+Netlist sorting complete. Time (s): cpu = 00:00:00.49 ; elapsed = 00:00:00.49 . Memory (MB): peak = 3079.559 ; gain = 0.000 ; free physical = 1911 ; free virtual = 10461
+INFO: [Netlist 29-17] Analyzing 32768 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2631.531 ; gain = 0.000 ; free physical = 1422 ; free virtual = 11429
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3135.578 ; gain = 0.000 ; free physical = 1937 ; free virtual = 10486
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Synth Design complete | Checksum: 397d39de
+Synth Design complete | Checksum: 2fdbdc31
 INFO: [Common 17-83] Releasing license: Synthesis
-28 Infos, 46 Warnings, 1 Critical Warnings and 0 Errors encountered.
+56 Infos, 8 Warnings, 1 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:24 . Memory (MB): peak = 2631.566 ; gain = 1082.797 ; free physical = 1422 ; free virtual = 11429
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1762.886; main = 1762.886; forked = 274.514
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3322.551; main = 2631.535; forked = 963.887
+synth_design: Time (s): cpu = 00:06:34 ; elapsed = 00:06:32 . Memory (MB): peak = 3135.613 ; gain = 1607.117 ; free physical = 1939 ; free virtual = 10489
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2513.179; main = 2295.763; forked = 274.525
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4043.441; main = 3135.582; forked = 963.887
 INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2655.543 ; gain = 0.000 ; free physical = 1422 ; free virtual = 11429
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.55 ; elapsed = 00:00:00.19 . Memory (MB): peak = 3159.590 ; gain = 0.000 ; free physical = 1930 ; free virtual = 10495
 INFO: [Common 17-1381] The checkpoint '/home/landon/country_guessr/country_guessr.runs/synth_1/vga_top.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file vga_top_utilization_synth.rpt -pb vga_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 15:07:40 2026...
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 21:26:34 2026...

@@ -1,49 +1,13 @@
-`timescale 1ns / 1ps
-//////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
-// 
-// Create Date: 11/16/2026 10:51:08 AM
-// Design Name: 
-// Module Name: clk_divider
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
-// Dependencies: 
-// 
-// Revision:
-// Revision 0.01 - File Created
-// Additional Comments:
-// 
-//////////////////////////////////////////////////////////////////////////////////
-
-
-module clk_divider(
-    input logic clk, rst,
+// Existing 100 MHz -> 25 MHz divider, as used in your working project.
+// A Clocking Wizard 25 MHz output is preferable for production clock routing.
+module clk_divider (
+    input  logic clk, rst,
     output logic clk_div
-    );
-    
-    logic [1:0] clk_cnt;
-    
+);
+    logic [1:0] count = 2'b00;
     always_ff @(posedge clk) begin
-        if (rst) clk_cnt <= 2'd0;
-        else clk_cnt <= clk_cnt + 2'd1;
+        if (rst) count <= 2'b00;
+        else     count <= count + 2'b01;
     end
-    
-    
-    assign clk_div = clk_cnt[1];
- 
-    
- 
- //Note: can also use Vivado's PLL/Clocking Wizard... --> tradeoffs?
- 
- 
+    assign clk_div = count[1];
 endmodule
-
-
-//100 MHz clk --> 25 MHz clk
-//every 4 system clocks, toggle divide clock
-
-//0 --> 1 --> 2 --> 3 --> 4
